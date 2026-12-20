@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "categories": {
     "Product & Project": {
       "cat_median": 194000,
       "n_jobs": 73,
       "skills": [
         {
-          "skill": "operational execution",
+          "skill": "contract manufacturers",
           "median": 270000,
           "n": 2,
           "dev": 39.2
@@ -18,7 +18,7 @@
           "dev": 39.2
         },
         {
-          "skill": "site readiness",
+          "skill": "deployment operations",
           "median": 270000,
           "n": 2,
           "dev": 39.2
@@ -30,13 +30,13 @@
           "dev": 39.2
         },
         {
-          "skill": "deployment operations",
+          "skill": "infrastructure deployment",
           "median": 270000,
           "n": 2,
           "dev": 39.2
         },
         {
-          "skill": "contract manufacturers",
+          "skill": "escalation management",
           "median": 270000,
           "n": 2,
           "dev": 39.2
@@ -49,18 +49,24 @@
         },
         {
           "skill": "technical program management",
-          "median": 248600,
-          "n": 3,
-          "dev": 28.1
+          "median": 239300,
+          "n": 4,
+          "dev": 23.4
         },
         {
-          "skill": "technical architecture",
-          "median": 222500,
+          "skill": "compliance",
+          "median": 221480,
           "n": 2,
-          "dev": 14.7
+          "dev": 14.2
         },
         {
-          "skill": "data systems",
+          "skill": "product management",
+          "median": 215000,
+          "n": 5,
+          "dev": 10.8
+        },
+        {
+          "skill": "system reliability",
           "median": 215000,
           "n": 2,
           "dev": 10.8
@@ -72,34 +78,28 @@
           "dev": 10.8
         },
         {
-          "skill": "scalable systems",
-          "median": 215000,
-          "n": 2,
-          "dev": 10.8
-        },
-        {
           "skill": "strategic execution",
           "median": 215000,
           "n": 2,
           "dev": 10.8
         },
         {
-          "skill": "system reliability",
+          "skill": "scalable systems",
           "median": 215000,
           "n": 2,
           "dev": 10.8
         },
         {
-          "skill": "program management",
-          "median": 208050,
+          "skill": "cross-functional leadership",
+          "median": 215000,
           "n": 2,
-          "dev": 7.2
+          "dev": 10.8
         },
         {
-          "skill": "ui/ux",
-          "median": 206750,
-          "n": 2,
-          "dev": 6.6
+          "skill": "engineering",
+          "median": 215000,
+          "n": 3,
+          "dev": 10.8
         },
         {
           "skill": "figma",
@@ -114,9 +114,15 @@
           "dev": 6.6
         },
         {
-          "skill": "data-driven",
+          "skill": "design systems",
+          "median": 204500,
+          "n": 2,
+          "dev": 5.4
+        },
+        {
+          "skill": "conversion experiments",
           "median": 203300,
-          "n": 3,
+          "n": 2,
           "dev": 4.8
         },
         {
@@ -132,58 +138,52 @@
           "dev": 4.8
         },
         {
-          "skill": "conversion experiments",
+          "skill": "data-driven",
           "median": 203300,
           "n": 2,
           "dev": 4.8
         },
         {
-          "skill": "product design",
-          "median": 195000,
-          "n": 11,
-          "dev": 0.5
+          "skill": "saas",
+          "median": 202980,
+          "n": 2,
+          "dev": 4.6
         },
         {
-          "skill": "cross-functional leadership",
-          "median": 194980,
-          "n": 4,
-          "dev": 0.5
+          "skill": "cross-functional collaboration",
+          "median": 201250,
+          "n": 2,
+          "dev": 3.7
         },
         {
-          "skill": "design systems",
+          "skill": "ui/ux",
+          "median": 199000,
+          "n": 3,
+          "dev": 2.6
+        },
+        {
+          "skill": "customer success",
           "median": 194000,
           "n": 3,
           "dev": 0.0
         },
         {
-          "skill": "customer success",
-          "median": 180750,
+          "skill": "data_driven",
+          "median": 188750,
           "n": 2,
-          "dev": -6.8
+          "dev": -2.7
+        },
+        {
+          "skill": "user experience",
+          "median": 182900,
+          "n": 6,
+          "dev": -5.7
         },
         {
           "skill": "experimentation",
           "median": 180000,
           "n": 5,
           "dev": -7.2
-        },
-        {
-          "skill": "collaboration",
-          "median": 175000,
-          "n": 3,
-          "dev": -9.8
-        },
-        {
-          "skill": "prototyping",
-          "median": 175000,
-          "n": 5,
-          "dev": -9.8
-        },
-        {
-          "skill": "automation",
-          "median": 174960,
-          "n": 3,
-          "dev": -9.8
         }
       ]
     },
@@ -192,46 +192,22 @@
       "n_jobs": 610,
       "skills": [
         {
-          "skill": "key_management",
-          "median": 428000,
-          "n": 2,
-          "dev": 137.5
-        },
-        {
           "skill": "encryption",
           "median": 428000,
           "n": 2,
           "dev": 137.5
         },
         {
-          "skill": "presales",
-          "median": 330000,
-          "n": 2,
-          "dev": 83.2
-        },
-        {
-          "skill": "authorization",
+          "skill": "authentication",
           "median": 315250,
           "n": 4,
           "dev": 75.0
         },
         {
-          "skill": "product demonstration",
-          "median": 287500,
-          "n": 2,
-          "dev": 59.6
-        },
-        {
-          "skill": "product strategy",
+          "skill": "technical content creation",
           "median": 272900,
           "n": 3,
           "dev": 51.5
-        },
-        {
-          "skill": "reliability engineering",
-          "median": 268000,
-          "n": 4,
-          "dev": 48.7
         },
         {
           "skill": "operational excellence",
@@ -240,37 +216,73 @@
           "dev": 48.7
         },
         {
-          "skill": "risk management",
+          "skill": "full-stack engineering",
+          "median": 268000,
+          "n": 3,
+          "dev": 48.7
+        },
+        {
+          "skill": "risk mitigation",
           "median": 268000,
           "n": 2,
           "dev": 48.7
         },
         {
-          "skill": "cdn",
+          "skill": "operational lifecycle",
+          "median": 268000,
+          "n": 2,
+          "dev": 48.7
+        },
+        {
+          "skill": "sre",
+          "median": 268000,
+          "n": 2,
+          "dev": 48.7
+        },
+        {
+          "skill": "technical discovery",
+          "median": 265500,
+          "n": 2,
+          "dev": 47.4
+        },
+        {
+          "skill": "incident response",
+          "median": 263720,
+          "n": 2,
+          "dev": 46.4
+        },
+        {
+          "skill": "sales engineering",
+          "median": 263000,
+          "n": 6,
+          "dev": 46.0
+        },
+        {
+          "skill": "networking",
           "median": 263000,
           "n": 5,
           "dev": 46.0
         },
         {
-          "skill": "public speaking",
+          "skill": "customer engagement",
+          "median": 263000,
+          "n": 7,
+          "dev": 46.0
+        },
+        {
+          "skill": "proof of concept",
           "median": 263000,
           "n": 2,
           "dev": 46.0
         },
         {
-          "skill": "sales engineering",
-          "median": 260500,
-          "n": 3,
-          "dev": 44.6
-        },
-        {
-          "skill": "technical strategy",
+          "skill": "backend engineering",
           "median": 260000,
-          "n": 6,
+          "n": 7,
           "dev": 44.3
         },
         {
-          "skill": "backend systems design",
+          "skill": "recommendation engine logic",
           "median": 260000,
           "n": 3,
           "dev": 44.3
@@ -282,9 +294,21 @@
           "dev": 44.3
         },
         {
-          "skill": "recommendation engine logic",
+          "skill": "backend systems design",
           "median": 260000,
           "n": 3,
+          "dev": 44.3
+        },
+        {
+          "skill": "spark processing",
+          "median": 260000,
+          "n": 3,
+          "dev": 44.3
+        },
+        {
+          "skill": "e2e testing frameworks",
+          "median": 260000,
+          "n": 6,
           "dev": 44.3
         },
         {
@@ -294,28 +318,16 @@
           "dev": 44.3
         },
         {
-          "skill": "complex state management",
+          "skill": "mobile engineering",
           "median": 260000,
-          "n": 6,
+          "n": 7,
           "dev": 44.3
         },
         {
-          "skill": "kotlin programming",
+          "skill": "high availability",
           "median": 260000,
           "n": 2,
           "dev": 44.3
-        },
-        {
-          "skill": "python development",
-          "median": 260000,
-          "n": 3,
-          "dev": 44.3
-        },
-        {
-          "skill": "technical architecture",
-          "median": 258200,
-          "n": 4,
-          "dev": 43.3
         },
         {
           "skill": "rspack",
@@ -324,19 +336,25 @@
           "dev": 43.2
         },
         {
-          "skill": "cross-functional-collaboration",
-          "median": 256500,
+          "skill": "rest",
+          "median": 256250,
           "n": 2,
-          "dev": 42.4
+          "dev": 42.2
         },
         {
-          "skill": "strategic planning",
-          "median": 256125,
-          "n": 4,
+          "skill": "product roadmap influence",
+          "median": 256000,
+          "n": 3,
           "dev": 42.1
         },
         {
-          "skill": "customer strategy",
+          "skill": "sales enablement",
+          "median": 256000,
+          "n": 2,
+          "dev": 42.1
+        },
+        {
+          "skill": "ai coding tools",
           "median": 255200,
           "n": 2,
           "dev": 41.6
@@ -348,28 +366,10 @@
           "dev": 41.6
         },
         {
-          "skill": "coaching",
-          "median": 252000,
-          "n": 2,
-          "dev": 39.9
-        },
-        {
-          "skill": "failure modes",
-          "median": 250000,
-          "n": 2,
-          "dev": 38.8
-        },
-        {
-          "skill": "production load testing",
-          "median": 250000,
-          "n": 2,
-          "dev": 38.8
-        },
-        {
-          "skill": "collaboration and enablement",
-          "median": 250000,
-          "n": 2,
-          "dev": 38.8
+          "skill": "technical strategy",
+          "median": 255000,
+          "n": 8,
+          "dev": 41.5
         }
       ]
     },
@@ -378,28 +378,10 @@
       "n_jobs": 116,
       "skills": [
         {
-          "skill": "data modeling",
-          "median": 259480,
+          "skill": "data infrastructure",
+          "median": 299537,
           "n": 2,
-          "dev": 121.9
-        },
-        {
-          "skill": "data engineering",
-          "median": 225037,
-          "n": 4,
-          "dev": 92.4
-        },
-        {
-          "skill": "cross-functional leadership",
-          "median": 215037,
-          "n": 2,
-          "dev": 83.9
-        },
-        {
-          "skill": "python programming",
-          "median": 215082,
-          "n": 4,
-          "dev": 83.9
+          "dev": 156.1
         },
         {
           "skill": "dbt",
@@ -408,19 +390,31 @@
           "dev": 66.7
         },
         {
-          "skill": "snowflake",
-          "median": 194750,
-          "n": 6,
-          "dev": 66.5
+          "skill": "data engineering",
+          "median": 195000,
+          "n": 3,
+          "dev": 66.7
         },
         {
-          "skill": "statistical modeling",
+          "skill": "machine learning",
           "median": 190000,
-          "n": 2,
+          "n": 6,
           "dev": 62.5
         },
         {
+          "skill": "data quality",
+          "median": 184980,
+          "n": 2,
+          "dev": 58.2
+        },
+        {
           "skill": "data governance",
+          "median": 182500,
+          "n": 3,
+          "dev": 56.0
+        },
+        {
+          "skill": "databricks",
           "median": 182500,
           "n": 3,
           "dev": 56.0
@@ -438,19 +432,7 @@
           "dev": 53.7
         },
         {
-          "skill": "kubernetes orchestration",
-          "median": 179721,
-          "n": 4,
-          "dev": 53.7
-        },
-        {
           "skill": "incident analysis workflows",
-          "median": 179721,
-          "n": 2,
-          "dev": 53.7
-        },
-        {
-          "skill": "user behavior data modeling",
           "median": 179721,
           "n": 2,
           "dev": 53.7
@@ -463,12 +445,12 @@
         },
         {
           "skill": "sql",
-          "median": 174960,
-          "n": 11,
+          "median": 175000,
+          "n": 16,
           "dev": 49.6
         },
         {
-          "skill": "strategic planning",
+          "skill": "python programming",
           "median": 175000,
           "n": 3,
           "dev": 49.6
@@ -476,13 +458,25 @@
         {
           "skill": "data analytics",
           "median": 169980,
-          "n": 6,
+          "n": 4,
           "dev": 45.3
+        },
+        {
+          "skill": "data",
+          "median": 169860,
+          "n": 2,
+          "dev": 45.2
         },
         {
           "skill": "fraud strategy",
           "median": 165000,
           "n": 2,
+          "dev": 41.1
+        },
+        {
+          "skill": "risk management",
+          "median": 165000,
+          "n": 3,
           "dev": 41.1
         },
         {
@@ -498,22 +492,22 @@
           "dev": 38.4
         },
         {
-          "skill": "python scripting",
-          "median": 152500,
+          "skill": "regulatory compliance",
+          "median": 159815,
+          "n": 4,
+          "dev": 36.6
+        },
+        {
+          "skill": "compliance",
+          "median": 139315,
           "n": 2,
-          "dev": 30.4
+          "dev": 19.1
         },
         {
-          "skill": "risk management",
-          "median": 144630,
-          "n": 6,
-          "dev": 23.7
-        },
-        {
-          "skill": "python",
-          "median": 141642,
-          "n": 6,
-          "dev": 21.1
+          "skill": "salesforce",
+          "median": 138020,
+          "n": 2,
+          "dev": 18.0
         },
         {
           "skill": "capital markets",
@@ -522,16 +516,22 @@
           "dev": 17.6
         },
         {
-          "skill": "analytics",
-          "median": 135000,
-          "n": 3,
-          "dev": 15.4
+          "skill": "regulatory reporting",
+          "median": 132000,
+          "n": 2,
+          "dev": 12.9
         },
         {
-          "skill": "data",
-          "median": 135000,
-          "n": 3,
-          "dev": 15.4
+          "skill": "master data management",
+          "median": 131750,
+          "n": 2,
+          "dev": 12.6
+        },
+        {
+          "skill": "revenue forecasting",
+          "median": 130150,
+          "n": 11,
+          "dev": 11.3
         },
         {
           "skill": "business process mapping",
@@ -540,16 +540,16 @@
           "dev": 10.9
         },
         {
-          "skill": "stakeholder communication",
+          "skill": "process automation",
           "median": 125000,
-          "n": 3,
+          "n": 5,
           "dev": 6.9
         },
         {
-          "skill": "revenue forecasting",
-          "median": 124000,
+          "skill": "anomaly detection",
+          "median": 124217,
           "n": 2,
-          "dev": 6.0
+          "dev": 6.2
         },
         {
           "skill": "requirements analysis",
@@ -564,16 +564,22 @@
       "n_jobs": 35,
       "skills": [
         {
-          "skill": "strategy",
-          "median": 322500,
-          "n": 2,
-          "dev": 99.1
-        },
-        {
           "skill": "strategic partnership",
           "median": 231785,
           "n": 2,
           "dev": 43.1
+        },
+        {
+          "skill": "organizational effectiveness",
+          "median": 231785,
+          "n": 2,
+          "dev": 43.1
+        },
+        {
+          "skill": "leadership development",
+          "median": 222500,
+          "n": 2,
+          "dev": 37.3
         },
         {
           "skill": "succession planning",
@@ -582,25 +588,19 @@
           "dev": 23.9
         },
         {
-          "skill": "change management",
-          "median": 200750,
+          "skill": "hr_systems_architecture",
+          "median": 199250,
           "n": 2,
-          "dev": 23.9
+          "dev": 23.0
+        },
+        {
+          "skill": "stakeholder_management",
+          "median": 199250,
+          "n": 2,
+          "dev": 23.0
         },
         {
           "skill": "system_integration",
-          "median": 199250,
-          "n": 2,
-          "dev": 23.0
-        },
-        {
-          "skill": "i_paas",
-          "median": 199250,
-          "n": 2,
-          "dev": 23.0
-        },
-        {
-          "skill": "automation",
           "median": 199250,
           "n": 2,
           "dev": 23.0
@@ -612,19 +612,25 @@
           "dev": 23.0
         },
         {
-          "skill": "agentic_ai",
+          "skill": "hris",
           "median": 199250,
           "n": 2,
           "dev": 23.0
         },
         {
-          "skill": "hr_systems_architecture",
+          "skill": "automation",
           "median": 199250,
           "n": 2,
           "dev": 23.0
         },
         {
-          "skill": "cross-functional leadership",
+          "skill": "organizational design",
+          "median": 168570,
+          "n": 3,
+          "dev": 4.1
+        },
+        {
+          "skill": "compliance",
           "median": 158500,
           "n": 2,
           "dev": -2.2
@@ -642,22 +648,16 @@
           "dev": 69.7
         },
         {
-          "skill": "cross-functional leadership",
-          "median": 215000,
-          "n": 3,
-          "dev": 49.3
-        },
-        {
-          "skill": "strategy",
-          "median": 215000,
-          "n": 3,
-          "dev": 49.3
-        },
-        {
           "skill": "consulting",
           "median": 211000,
           "n": 2,
           "dev": 46.5
+        },
+        {
+          "skill": "strategy",
+          "median": 208400,
+          "n": 2,
+          "dev": 44.7
         },
         {
           "skill": "product",
@@ -672,25 +672,37 @@
           "dev": 43.8
         },
         {
-          "skill": "strategic planning",
-          "median": 207000,
-          "n": 5,
-          "dev": 43.8
-        },
-        {
           "skill": "vendor management",
           "median": 197500,
           "n": 2,
           "dev": 37.2
         },
         {
-          "skill": "vendor relationship management",
-          "median": 194000,
-          "n": 3,
-          "dev": 34.7
+          "skill": "fintech",
+          "median": 195000,
+          "n": 2,
+          "dev": 35.4
         },
         {
-          "skill": "data analytics",
+          "skill": "product marketing",
+          "median": 195000,
+          "n": 2,
+          "dev": 35.4
+        },
+        {
+          "skill": "change management",
+          "median": 185000,
+          "n": 3,
+          "dev": 28.5
+        },
+        {
+          "skill": "sales operations",
+          "median": 184500,
+          "n": 2,
+          "dev": 28.1
+        },
+        {
+          "skill": "revenue operations",
           "median": 184500,
           "n": 2,
           "dev": 28.1
@@ -702,28 +714,16 @@
           "dev": 25.0
         },
         {
-          "skill": "workflow optimization",
-          "median": 165125,
-          "n": 2,
-          "dev": 14.7
-        },
-        {
-          "skill": "change management",
-          "median": 158000,
-          "n": 5,
-          "dev": 9.7
-        },
-        {
-          "skill": "program management",
+          "skill": "lean six sigma",
           "median": 158000,
           "n": 3,
           "dev": 9.7
         },
         {
-          "skill": "servicing strategy",
-          "median": 153500,
+          "skill": "data-driven decision making",
+          "median": 155400,
           "n": 2,
-          "dev": 6.6
+          "dev": 7.9
         },
         {
           "skill": "operations enablement",
@@ -732,7 +732,7 @@
           "dev": 6.6
         },
         {
-          "skill": "lean six sigma",
+          "skill": "servicing strategy",
           "median": 153500,
           "n": 2,
           "dev": 6.6
@@ -750,10 +750,10 @@
           "dev": 4.9
         },
         {
-          "skill": "risk management",
-          "median": 147242,
-          "n": 2,
-          "dev": 2.3
+          "skill": "process optimization",
+          "median": 146610,
+          "n": 6,
+          "dev": 1.8
         },
         {
           "skill": "data governance",
@@ -762,16 +762,40 @@
           "dev": 1.8
         },
         {
+          "skill": "customer support",
+          "median": 145000,
+          "n": 2,
+          "dev": 0.7
+        },
+        {
+          "skill": "compliance",
+          "median": 141450,
+          "n": 5,
+          "dev": -1.8
+        },
+        {
           "skill": "supplier relationship management",
           "median": 135705,
           "n": 2,
           "dev": -5.8
         },
         {
-          "skill": "agentic ai",
+          "skill": "enterprise platform",
           "median": 135500,
           "n": 3,
           "dev": -5.9
+        },
+        {
+          "skill": "performance management",
+          "median": 131580,
+          "n": 3,
+          "dev": -8.6
+        },
+        {
+          "skill": "budget management",
+          "median": 131630,
+          "n": 2,
+          "dev": -8.6
         },
         {
           "skill": "project management",
@@ -780,40 +804,22 @@
           "dev": -8.6
         },
         {
-          "skill": "procurement",
-          "median": 130755,
-          "n": 2,
-          "dev": -9.2
-        },
-        {
-          "skill": "team leadership",
-          "median": 129000,
-          "n": 4,
-          "dev": -10.4
-        },
-        {
           "skill": "saas",
           "median": 127500,
           "n": 2,
           "dev": -11.5
         },
         {
-          "skill": "domain expertise",
-          "median": 122100,
+          "skill": "process_optimization",
+          "median": 123000,
+          "n": 3,
+          "dev": -14.6
+        },
+        {
+          "skill": "vendor coordination",
+          "median": 122630,
           "n": 2,
-          "dev": -15.2
-        },
-        {
-          "skill": "data analysis",
-          "median": 114100,
-          "n": 4,
-          "dev": -20.8
-        },
-        {
-          "skill": "process improvement",
-          "median": 111790,
-          "n": 4,
-          "dev": -22.4
+          "dev": -14.8
         }
       ]
     },
@@ -822,22 +828,16 @@
       "n_jobs": 45,
       "skills": [
         {
-          "skill": "quality improvement",
-          "median": 276725,
+          "skill": "patient safety",
+          "median": 278450,
           "n": 2,
-          "dev": 106.5
+          "dev": 107.8
         },
         {
-          "skill": "policy development",
-          "median": 276725,
-          "n": 2,
-          "dev": 106.5
-        },
-        {
-          "skill": "clinical leadership",
-          "median": 247500,
+          "skill": "patient care",
+          "median": 226150,
           "n": 3,
-          "dev": 84.7
+          "dev": 68.8
         },
         {
           "skill": "staff supervision",
@@ -846,7 +846,7 @@
           "dev": 68.8
         },
         {
-          "skill": "chart review",
+          "skill": "professional practice evaluation",
           "median": 223450,
           "n": 2,
           "dev": 66.8
@@ -858,19 +858,31 @@
           "dev": 66.8
         },
         {
-          "skill": "quality frameworks",
-          "median": 223450,
-          "n": 2,
-          "dev": 66.8
-        },
-        {
           "skill": "clinical quality",
           "median": 223450,
           "n": 2,
           "dev": 66.8
         },
         {
+          "skill": "quality monitoring",
+          "median": 223450,
+          "n": 2,
+          "dev": 66.8
+        },
+        {
+          "skill": "clinical oversight",
+          "median": 221725,
+          "n": 6,
+          "dev": 65.5
+        },
+        {
           "skill": "multi-state licensing",
+          "median": 205871,
+          "n": 2,
+          "dev": 53.6
+        },
+        {
+          "skill": "healthcare navigation",
           "median": 205871,
           "n": 2,
           "dev": 53.6
@@ -882,25 +894,13 @@
           "dev": 53.6
         },
         {
-          "skill": "primary care",
+          "skill": "medical triage",
           "median": 153500,
-          "n": 4,
+          "n": 2,
           "dev": 14.6
         },
         {
-          "skill": "patient advocacy",
-          "median": 153500,
-          "n": 7,
-          "dev": 14.6
-        },
-        {
-          "skill": "clinical assessment",
-          "median": 153500,
-          "n": 3,
-          "dev": 14.6
-        },
-        {
-          "skill": "diagnosis",
+          "skill": "chronic disease management",
           "median": 153500,
           "n": 4,
           "dev": 14.6
@@ -912,16 +912,46 @@
           "dev": 14.6
         },
         {
-          "skill": "patient education",
+          "skill": "diagnosis",
           "median": 153500,
-          "n": 6,
+          "n": 4,
           "dev": 14.6
         },
         {
-          "skill": "clinical practice",
+          "skill": "palliative care",
+          "median": 153500,
+          "n": 5,
+          "dev": 14.6
+        },
+        {
+          "skill": "geriatrics",
+          "median": 153500,
+          "n": 2,
+          "dev": 14.6
+        },
+        {
+          "skill": "case management",
+          "median": 138800,
+          "n": 2,
+          "dev": 3.6
+        },
+        {
+          "skill": "compliance",
           "median": 137247,
           "n": 3,
           "dev": 2.4
+        },
+        {
+          "skill": "collaboration",
+          "median": 135250,
+          "n": 2,
+          "dev": 0.9
+        },
+        {
+          "skill": "communication",
+          "median": 130673,
+          "n": 2,
+          "dev": -2.5
         },
         {
           "skill": "clinical supervision",
@@ -930,16 +960,10 @@
           "dev": -4.8
         },
         {
-          "skill": "hospice care",
-          "median": 124100,
-          "n": 3,
-          "dev": -7.4
-        },
-        {
-          "skill": "clinical oversight",
-          "median": 124100,
-          "n": 3,
-          "dev": -7.4
+          "skill": "business development",
+          "median": 127400,
+          "n": 2,
+          "dev": -4.9
         },
         {
           "skill": "nursing",
@@ -954,10 +978,10 @@
           "dev": -10.5
         },
         {
-          "skill": "sales",
-          "median": 117000,
-          "n": 3,
-          "dev": -12.7
+          "skill": "medical device knowledge",
+          "median": 111000,
+          "n": 2,
+          "dev": -17.2
         },
         {
           "skill": "sales support",
@@ -972,31 +996,13 @@
           "dev": -18.3
         },
         {
-          "skill": "account management",
-          "median": 109475,
-          "n": 2,
-          "dev": -18.3
-        },
-        {
           "skill": "behavioral monitoring",
           "median": 97500,
           "n": 3,
           "dev": -27.2
         },
         {
-          "skill": "autism therapy",
-          "median": 97500,
-          "n": 3,
-          "dev": -27.2
-        },
-        {
-          "skill": "client assessment",
-          "median": 97500,
-          "n": 3,
-          "dev": -27.2
-        },
-        {
-          "skill": "treatment planning",
+          "skill": "behavioral interventions",
           "median": 97500,
           "n": 3,
           "dev": -27.2
@@ -1008,22 +1014,10 @@
       "n_jobs": 139,
       "skills": [
         {
-          "skill": "analytics",
-          "median": 378250,
+          "skill": "retail",
+          "median": 405000,
           "n": 2,
-          "dev": 132.1
-        },
-        {
-          "skill": "strategic_partnerships",
-          "median": 348750,
-          "n": 3,
-          "dev": 114.0
-        },
-        {
-          "skill": "sales_leadership",
-          "median": 348750,
-          "n": 3,
-          "dev": 114.0
+          "dev": 148.5
         },
         {
           "skill": "partnerships",
@@ -1032,10 +1026,16 @@
           "dev": 102.5
         },
         {
-          "skill": "observability",
-          "median": 309500,
+          "skill": "strategic",
+          "median": 324500,
           "n": 2,
-          "dev": 89.9
+          "dev": 99.1
+        },
+        {
+          "skill": "sales_leadership",
+          "median": 315125,
+          "n": 2,
+          "dev": 93.3
         },
         {
           "skill": "prometheus",
@@ -1044,16 +1044,16 @@
           "dev": 89.9
         },
         {
-          "skill": "kubernetes",
+          "skill": "observability",
           "median": 309500,
           "n": 2,
           "dev": 89.9
         },
         {
           "skill": "strategy",
-          "median": 307750,
-          "n": 6,
-          "dev": 88.8
+          "median": 301000,
+          "n": 5,
+          "dev": 84.7
         },
         {
           "skill": "it_architecture",
@@ -1062,7 +1062,7 @@
           "dev": 84.7
         },
         {
-          "skill": "enterprise_sales",
+          "skill": "customer_engagement",
           "median": 301000,
           "n": 3,
           "dev": 84.7
@@ -1074,13 +1074,19 @@
           "dev": 84.7
         },
         {
+          "skill": "forecasting",
+          "median": 301000,
+          "n": 3,
+          "dev": 84.7
+        },
+        {
           "skill": "fintech",
           "median": 296250,
           "n": 2,
           "dev": 81.7
         },
         {
-          "skill": "consensus",
+          "skill": "executive",
           "median": 292500,
           "n": 2,
           "dev": 79.4
@@ -1092,43 +1098,55 @@
           "dev": 79.4
         },
         {
+          "skill": "complex",
+          "median": 292500,
+          "n": 2,
+          "dev": 79.4
+        },
+        {
+          "skill": "negotiation",
+          "median": 290000,
+          "n": 5,
+          "dev": 77.9
+        },
+        {
           "skill": "pipeline",
           "median": 289750,
           "n": 8,
           "dev": 77.8
         },
         {
-          "skill": "salesforce",
-          "median": 280000,
-          "n": 3,
-          "dev": 71.8
-        },
-        {
           "skill": "revenue growth",
-          "median": 276150,
-          "n": 4,
-          "dev": 69.4
+          "median": 285000,
+          "n": 3,
+          "dev": 74.8
         },
         {
-          "skill": "enterprise",
-          "median": 271000,
-          "n": 16,
-          "dev": 66.3
-        },
-        {
-          "skill": "market_strategy",
-          "median": 271000,
+          "skill": "attribution",
+          "median": 275000,
           "n": 2,
-          "dev": 66.3
+          "dev": 68.7
         },
         {
-          "skill": "market_creation",
+          "skill": "competitive_analysis",
           "median": 271000,
-          "n": 2,
+          "n": 3,
           "dev": 66.3
         },
         {
           "skill": "product_marketing",
+          "median": 271000,
+          "n": 2,
+          "dev": 66.3
+        },
+        {
+          "skill": "api_platform",
+          "median": 271000,
+          "n": 2,
+          "dev": 66.3
+        },
+        {
+          "skill": "product_strategy",
           "median": 271000,
           "n": 2,
           "dev": 66.3
@@ -1141,9 +1159,9 @@
         },
         {
           "skill": "saas",
-          "median": 261250,
-          "n": 6,
-          "dev": 60.3
+          "median": 255500,
+          "n": 8,
+          "dev": 56.7
         },
         {
           "skill": "security",
@@ -1152,19 +1170,7 @@
           "dev": 56.7
         },
         {
-          "skill": "solutions engineering",
-          "median": 255500,
-          "n": 2,
-          "dev": 56.7
-        },
-        {
-          "skill": "cdn",
-          "median": 255500,
-          "n": 2,
-          "dev": 56.7
-        },
-        {
-          "skill": "pre-sales",
+          "skill": "customer engagement",
           "median": 255500,
           "n": 2,
           "dev": 56.7
@@ -1176,16 +1182,16 @@
           "dev": 56.7
         },
         {
-          "skill": "technical presentations",
+          "skill": "pre-sales",
           "median": 255500,
           "n": 2,
           "dev": 56.7
         },
         {
-          "skill": "technical",
-          "median": 255000,
+          "skill": "solutions engineering",
+          "median": 255500,
           "n": 2,
-          "dev": 56.4
+          "dev": 56.7
         }
       ]
     },
@@ -1200,7 +1206,7 @@
           "dev": 29.8
         },
         {
-          "skill": "support",
+          "skill": "customer",
           "median": 107125,
           "n": 2,
           "dev": 29.8
@@ -1210,6 +1216,12 @@
           "median": 80500,
           "n": 2,
           "dev": -2.4
+        },
+        {
+          "skill": "veterinary_software",
+          "median": 72500,
+          "n": 2,
+          "dev": -12.1
         }
       ]
     },
@@ -1218,7 +1230,13 @@
       "n_jobs": 48,
       "skills": [
         {
-          "skill": "risk-based audit program",
+          "skill": "treasury_operations",
+          "median": 272500,
+          "n": 2,
+          "dev": 79.6
+        },
+        {
+          "skill": "internal audit",
           "median": 266250,
           "n": 2,
           "dev": 75.5
@@ -1230,19 +1248,19 @@
           "dev": 75.5
         },
         {
-          "skill": "sox readiness",
-          "median": 251287,
+          "skill": "compliance",
+          "median": 220750,
           "n": 2,
-          "dev": 65.7
+          "dev": 45.5
         },
         {
-          "skill": "risk management",
-          "median": 247500,
-          "n": 3,
-          "dev": 63.2
+          "skill": "audit management",
+          "median": 215000,
+          "n": 2,
+          "dev": 41.7
         },
         {
-          "skill": "cross-functional partnership",
+          "skill": "financial analysis",
           "median": 205000,
           "n": 3,
           "dev": 35.1
@@ -1260,16 +1278,16 @@
           "dev": 31.9
         },
         {
+          "skill": "financial modeling",
+          "median": 200000,
+          "n": 2,
+          "dev": 31.9
+        },
+        {
           "skill": "financial planning",
           "median": 199500,
           "n": 2,
           "dev": 31.5
-        },
-        {
-          "skill": "sql",
-          "median": 194000,
-          "n": 5,
-          "dev": 27.9
         },
         {
           "skill": "budgeting",
@@ -1278,10 +1296,10 @@
           "dev": 26.9
         },
         {
-          "skill": "financial analysis",
-          "median": 190000,
-          "n": 6,
-          "dev": 25.3
+          "skill": "project management",
+          "median": 177500,
+          "n": 2,
+          "dev": 17.0
         },
         {
           "skill": "technical accounting",
@@ -1290,15 +1308,9 @@
           "dev": 17.0
         },
         {
-          "skill": "project management",
-          "median": 177500,
-          "n": 2,
-          "dev": 17.0
-        },
-        {
-          "skill": "strategic planning",
+          "skill": "sql",
           "median": 175000,
-          "n": 4,
+          "n": 7,
           "dev": 15.4
         },
         {
@@ -1308,10 +1320,10 @@
           "dev": 13.7
         },
         {
-          "skill": "tax",
-          "median": 168750,
+          "skill": "netsuite",
+          "median": 162500,
           "n": 2,
-          "dev": 11.2
+          "dev": 7.1
         },
         {
           "skill": "finance",
@@ -1321,9 +1333,9 @@
         },
         {
           "skill": "accounting",
-          "median": 150500,
-          "n": 8,
-          "dev": -0.8
+          "median": 155000,
+          "n": 5,
+          "dev": 2.2
         },
         {
           "skill": "reconciliation",
@@ -1338,6 +1350,18 @@
           "dev": -7.7
         },
         {
+          "skill": "financial reporting",
+          "median": 140000,
+          "n": 5,
+          "dev": -7.7
+        },
+        {
+          "skill": "excel",
+          "median": 135000,
+          "n": 3,
+          "dev": -11.0
+        },
+        {
           "skill": "us gaap",
           "median": 125000,
           "n": 2,
@@ -1350,10 +1374,10 @@
       "n_jobs": 23,
       "skills": [
         {
-          "skill": "data",
-          "median": 275000,
+          "skill": "drafting",
+          "median": 242500,
           "n": 2,
-          "dev": 42.1
+          "dev": 25.3
         },
         {
           "skill": "governance",
@@ -1362,22 +1386,16 @@
           "dev": 7.1
         },
         {
-          "skill": "privacy",
+          "skill": "negotiation",
           "median": 205000,
           "n": 3,
           "dev": 5.9
         },
         {
-          "skill": "negotiation",
-          "median": 189980,
-          "n": 2,
-          "dev": -1.8
-        },
-        {
           "skill": "legal",
-          "median": 174960,
-          "n": 3,
-          "dev": -9.6
+          "median": 169180,
+          "n": 4,
+          "dev": -12.6
         },
         {
           "skill": "legal_advice",
@@ -1386,31 +1404,31 @@
           "dev": -12.6
         },
         {
+          "skill": "compliance",
+          "median": 156700,
+          "n": 12,
+          "dev": -19.0
+        },
+        {
           "skill": "risk_management",
           "median": 156700,
           "n": 4,
           "dev": -19.0
         },
         {
+          "skill": "fintech",
+          "median": 150000,
+          "n": 3,
+          "dev": -22.5
+        },
+        {
           "skill": "regulatory",
           "median": 150000,
-          "n": 8,
+          "n": 6,
           "dev": -22.5
         },
         {
-          "skill": "compliance",
-          "median": 150000,
-          "n": 5,
-          "dev": -22.5
-        },
-        {
-          "skill": "risk",
-          "median": 135000,
-          "n": 2,
-          "dev": -30.3
-        },
-        {
-          "skill": "fintech",
+          "skill": "consumer",
           "median": 135000,
           "n": 2,
           "dev": -30.3
@@ -1422,10 +1440,16 @@
       "n_jobs": 16,
       "skills": [
         {
+          "skill": "technical leadership",
+          "median": 183540,
+          "n": 2,
+          "dev": 8.9
+        },
+        {
           "skill": "automation",
-          "median": 175000,
-          "n": 3,
-          "dev": 3.8
+          "median": 156250,
+          "n": 2,
+          "dev": -7.3
         }
       ]
     },
@@ -1437,7 +1461,14 @@
     "Skilled Trades & Field": {
       "cat_median": 126000,
       "n_jobs": 3,
-      "skills": []
+      "skills": [
+        {
+          "skill": "carpentry",
+          "median": 167500,
+          "n": 2,
+          "dev": 32.9
+        }
+      ]
     },
     "Other": {
       "cat_median": 135125,
@@ -1450,25 +1481,13 @@
           "dev": 153.8
         },
         {
-          "skill": "technical proficiency",
+          "skill": "it architecture",
           "median": 343000,
           "n": 2,
           "dev": 153.8
         },
         {
-          "skill": "leadership",
-          "median": 343000,
-          "n": 2,
-          "dev": 153.8
-        },
-        {
-          "skill": "enterprise architecture",
-          "median": 337000,
-          "n": 5,
-          "dev": 149.4
-        },
-        {
-          "skill": "executive sponsorship programs",
+          "skill": "cloud operating models",
           "median": 337000,
           "n": 3,
           "dev": 149.4
@@ -1480,22 +1499,28 @@
           "dev": 149.4
         },
         {
-          "skill": "precision forecasting",
-          "median": 337000,
-          "n": 2,
-          "dev": 149.4
-        },
-        {
-          "skill": "platform sales",
-          "median": 337000,
-          "n": 2,
-          "dev": 149.4
-        },
-        {
           "skill": "virtual team management",
           "median": 337000,
           "n": 2,
           "dev": 149.4
+        },
+        {
+          "skill": "multi-million dollar sales targets",
+          "median": 337000,
+          "n": 2,
+          "dev": 149.4
+        },
+        {
+          "skill": "sales leadership",
+          "median": 337000,
+          "n": 2,
+          "dev": 149.4
+        },
+        {
+          "skill": "quota attainment",
+          "median": 336920,
+          "n": 2,
+          "dev": 149.3
         },
         {
           "skill": "complex deal closing",
@@ -1504,31 +1529,37 @@
           "dev": 149.3
         },
         {
-          "skill": "b2b enterprise selling",
+          "skill": "consultative sales cycles",
           "median": 336920,
           "n": 2,
           "dev": 149.3
         },
         {
           "skill": "executive stakeholder engagement",
-          "median": 319940,
-          "n": 3,
-          "dev": 136.8
+          "median": 336920,
+          "n": 2,
+          "dev": 149.3
         },
         {
-          "skill": "meddpic sales methodology",
+          "skill": "outbound pipeline generation",
           "median": 319940,
-          "n": 3,
-          "dev": 136.8
-        },
-        {
-          "skill": "sled account management",
-          "median": 319500,
           "n": 4,
-          "dev": 136.4
+          "dev": 136.8
+        },
+        {
+          "skill": "territory planning",
+          "median": 319720,
+          "n": 8,
+          "dev": 136.6
         },
         {
           "skill": "sales strategy",
+          "median": 319500,
+          "n": 6,
+          "dev": 136.4
+        },
+        {
+          "skill": "sled account management",
           "median": 319500,
           "n": 4,
           "dev": 136.4
@@ -1540,27 +1571,27 @@
           "dev": 136.4
         },
         {
-          "skill": "complex sales cycles",
-          "median": 319500,
-          "n": 4,
-          "dev": 136.4
+          "skill": "contract negotiations",
+          "median": 304750,
+          "n": 6,
+          "dev": 125.5
+        },
+        {
+          "skill": "technical understanding",
+          "median": 303250,
+          "n": 2,
+          "dev": 124.4
         },
         {
           "skill": "pipeline management",
-          "median": 310250,
-          "n": 14,
-          "dev": 129.6
-        },
-        {
-          "skill": "territory planning",
-          "median": 309250,
-          "n": 14,
-          "dev": 128.9
+          "median": 301000,
+          "n": 15,
+          "dev": 122.8
         },
         {
           "skill": "enterprise sales",
           "median": 294000,
-          "n": 8,
+          "n": 6,
           "dev": 117.6
         },
         {
@@ -1570,21 +1601,27 @@
           "dev": 113.3
         },
         {
-          "skill": "customer success handoff",
+          "skill": "quote creation",
           "median": 285000,
           "n": 2,
           "dev": 110.9
         },
         {
-          "skill": "proposal negotiations",
-          "median": 285000,
+          "skill": "talent acquisition",
+          "median": 282250,
           "n": 2,
-          "dev": 110.9
+          "dev": 108.9
         },
         {
-          "skill": "customer relationship handoff",
+          "skill": "sales pipeline management",
           "median": 280000,
-          "n": 3,
+          "n": 17,
+          "dev": 107.2
+        },
+        {
+          "skill": "infrastructure technology sales",
+          "median": 280000,
+          "n": 8,
           "dev": 107.2
         },
         {
@@ -1594,21 +1631,15 @@
           "dev": 107.2
         },
         {
-          "skill": "infrastructure technology sales",
-          "median": 280000,
-          "n": 13,
-          "dev": 107.2
-        },
-        {
-          "skill": "medd(p)icc methodology",
-          "median": 280000,
-          "n": 6,
-          "dev": 107.2
-        },
-        {
           "skill": "open source familiarity",
           "median": 280000,
-          "n": 5,
+          "n": 2,
+          "dev": 107.2
+        },
+        {
+          "skill": "salesforce proficiency",
+          "median": 280000,
+          "n": 2,
           "dev": 107.2
         },
         {
@@ -1618,213 +1649,232 @@
           "dev": 107.2
         },
         {
-          "skill": "consultative sales approach",
+          "skill": "technical product selling",
           "median": 280000,
-          "n": 5,
+          "n": 4,
           "dev": 107.2
         }
       ]
     },
     "Product": {
-      "cat_median": 191500,
-      "n_jobs": 95,
+      "cat_median": 190250,
+      "n_jobs": 96,
       "skills": [
         {
-          "skill": "cross-functional alignment",
-          "median": 343750,
-          "n": 2,
-          "dev": 79.5
+          "skill": "people management",
+          "median": 330000,
+          "n": 3,
+          "dev": 73.5
+        },
+        {
+          "skill": "cross-functional leadership",
+          "median": 298350,
+          "n": 3,
+          "dev": 56.8
         },
         {
           "skill": "product roadmap development",
           "median": 284250,
           "n": 2,
-          "dev": 48.4
+          "dev": 49.4
         },
         {
-          "skill": "strategic planning",
-          "median": 277500,
+          "skill": "product management",
+          "median": 279175,
           "n": 6,
-          "dev": 44.9
+          "dev": 46.7
         },
         {
-          "skill": "cross-functional leadership",
+          "skill": "fintech product management",
           "median": 260000,
-          "n": 20,
-          "dev": 35.8
-        },
-        {
-          "skill": "funnel analysis",
-          "median": 260000,
-          "n": 5,
-          "dev": 35.8
-        },
-        {
-          "skill": "credit decisioning",
-          "median": 260000,
-          "n": 2,
-          "dev": 35.8
+          "n": 3,
+          "dev": 36.7
         },
         {
           "skill": "strategic prioritization",
           "median": 260000,
           "n": 2,
-          "dev": 35.8
+          "dev": 36.7
         },
         {
-          "skill": "purchasing power optimization",
+          "skill": "responsible access to credit",
           "median": 260000,
           "n": 2,
-          "dev": 35.8
+          "dev": 36.7
         },
         {
           "skill": "behavioral data interpretation",
           "median": 260000,
           "n": 2,
-          "dev": 35.8
+          "dev": 36.7
         },
         {
-          "skill": "roadmap strategy",
-          "median": 245430,
+          "skill": "merchant prequalification strategy",
+          "median": 260000,
           "n": 2,
-          "dev": 28.2
+          "dev": 36.7
+        },
+        {
+          "skill": "consumer journey mapping",
+          "median": 260000,
+          "n": 2,
+          "dev": 36.7
+        },
+        {
+          "skill": "product judgment",
+          "median": 245000,
+          "n": 2,
+          "dev": 28.8
+        },
+        {
+          "skill": "ai strategy",
+          "median": 238750,
+          "n": 2,
+          "dev": 25.5
+        },
+        {
+          "skill": "revenue forecasting",
+          "median": 237500,
+          "n": 4,
+          "dev": 24.8
         },
         {
           "skill": "operational excellence",
           "median": 232000,
           "n": 2,
-          "dev": 21.1
+          "dev": 21.9
         },
         {
-          "skill": "analytics",
-          "median": 221500,
-          "n": 2,
-          "dev": 15.7
+          "skill": "product strategy",
+          "median": 225385,
+          "n": 10,
+          "dev": 18.5
         },
         {
-          "skill": "roadmap ownership",
-          "median": 216750,
-          "n": 2,
-          "dev": 13.2
+          "skill": "stakeholder influence",
+          "median": 222650,
+          "n": 3,
+          "dev": 17.0
         },
         {
-          "skill": "workflow optimization",
-          "median": 210000,
+          "skill": "information architecture",
+          "median": 214027,
           "n": 2,
-          "dev": 9.7
+          "dev": 12.5
         },
         {
           "skill": "roadmap planning",
           "median": 209010,
           "n": 12,
-          "dev": 9.1
-        },
-        {
-          "skill": "stakeholder management",
-          "median": 208755,
-          "n": 2,
-          "dev": 9.0
-        },
-        {
-          "skill": "stakeholder influence",
-          "median": 207580,
-          "n": 2,
-          "dev": 8.4
+          "dev": 9.9
         },
         {
           "skill": "data analysis",
           "median": 203385,
           "n": 8,
-          "dev": 6.2
-        },
-        {
-          "skill": "product strategy",
-          "median": 200625,
-          "n": 4,
-          "dev": 4.8
-        },
-        {
-          "skill": "vendor relationship management",
-          "median": 198755,
-          "n": 2,
-          "dev": 3.8
+          "dev": 6.9
         },
         {
           "skill": "strategy",
           "median": 197500,
           "n": 2,
-          "dev": 3.1
-        },
-        {
-          "skill": "kubernetes orchestration",
-          "median": 197500,
-          "n": 2,
-          "dev": 3.1
+          "dev": 3.8
         },
         {
           "skill": "figma prototyping",
           "median": 197250,
           "n": 2,
-          "dev": 3.0
+          "dev": 3.7
         },
         {
           "skill": "go-to-market strategy",
           "median": 196751,
           "n": 8,
-          "dev": 2.7
+          "dev": 3.4
         },
         {
-          "skill": "billing lifecycle governance",
-          "median": 192510,
-          "n": 2,
-          "dev": 0.5
-        },
-        {
-          "skill": "new product introduction npi",
-          "median": 192510,
-          "n": 2,
-          "dev": 0.5
-        },
-        {
-          "skill": "saas platform experience",
-          "median": 192510,
-          "n": 2,
-          "dev": 0.5
+          "skill": "stakeholder alignment",
+          "median": 195000,
+          "n": 3,
+          "dev": 2.5
         },
         {
           "skill": "distributed backend architecture",
           "median": 192510,
           "n": 2,
-          "dev": 0.5
+          "dev": 1.2
+        },
+        {
+          "skill": "enterprise pim systems",
+          "median": 192510,
+          "n": 2,
+          "dev": 1.2
+        },
+        {
+          "skill": "saas platform experience",
+          "median": 192510,
+          "n": 2,
+          "dev": 1.2
+        },
+        {
+          "skill": "product roadmap execution",
+          "median": 192510,
+          "n": 3,
+          "dev": 1.2
         },
         {
           "skill": "api syndication layers",
           "median": 192510,
           "n": 2,
-          "dev": 0.5
+          "dev": 1.2
         },
         {
-          "skill": "product catalog management",
+          "skill": "new product introduction npi",
           "median": 192510,
           "n": 2,
-          "dev": 0.5
+          "dev": 1.2
+        },
+        {
+          "skill": "regulatory compliance navigation",
+          "median": 181500,
+          "n": 2,
+          "dev": -4.6
         }
       ]
     },
     "Security": {
       "cat_median": 174960,
       "n_jobs": 7,
-      "skills": []
+      "skills": [
+        {
+          "skill": "risk assessment",
+          "median": 135750,
+          "n": 2,
+          "dev": -22.4
+        }
+      ]
     },
     "Management": {
       "cat_median": 150000,
       "n_jobs": 232,
       "skills": [
         {
-          "skill": "portfolio performance",
-          "median": 312500,
+          "skill": "people development",
+          "median": 299075,
           "n": 2,
-          "dev": 108.3
+          "dev": 99.4
+        },
+        {
+          "skill": "technical review",
+          "median": 258000,
+          "n": 2,
+          "dev": 72.0
+        },
+        {
+          "skill": "machine learning modeling",
+          "median": 258000,
+          "n": 2,
+          "dev": 72.0
         },
         {
           "skill": "sql data analysis",
@@ -1833,13 +1883,7 @@
           "dev": 72.0
         },
         {
-          "skill": "underwriting risk validation",
-          "median": 258000,
-          "n": 2,
-          "dev": 72.0
-        },
-        {
-          "skill": "technical review",
+          "skill": "quantitative analytics",
           "median": 258000,
           "n": 2,
           "dev": 72.0
@@ -1851,16 +1895,10 @@
           "dev": 72.0
         },
         {
-          "skill": "credit risk management",
+          "skill": "leadership",
           "median": 258000,
           "n": 2,
           "dev": 72.0
-        },
-        {
-          "skill": "risk management",
-          "median": 241500,
-          "n": 3,
-          "dev": 61.0
         },
         {
           "skill": "sql",
@@ -1869,28 +1907,52 @@
           "dev": 59.2
         },
         {
-          "skill": "cross-functional collaboration",
-          "median": 237812,
-          "n": 2,
-          "dev": 58.5
-        },
-        {
           "skill": "enterprise account management",
           "median": 233875,
-          "n": 2,
+          "n": 4,
           "dev": 55.9
         },
         {
-          "skill": "python scripting",
-          "median": 231000,
-          "n": 3,
-          "dev": 54.0
+          "skill": "strategic planning",
+          "median": 233250,
+          "n": 4,
+          "dev": 55.5
         },
         {
-          "skill": "strategic partnerships",
-          "median": 230000,
-          "n": 7,
-          "dev": 53.3
+          "skill": "financial reporting",
+          "median": 229037,
+          "n": 2,
+          "dev": 52.7
+        },
+        {
+          "skill": "partnership management",
+          "median": 225500,
+          "n": 3,
+          "dev": 50.3
+        },
+        {
+          "skill": "strategy",
+          "median": 225187,
+          "n": 2,
+          "dev": 50.1
+        },
+        {
+          "skill": "relationship management",
+          "median": 216250,
+          "n": 4,
+          "dev": 44.2
+        },
+        {
+          "skill": "media relations",
+          "median": 215000,
+          "n": 2,
+          "dev": 43.3
+        },
+        {
+          "skill": "retention",
+          "median": 214500,
+          "n": 2,
+          "dev": 43.0
         },
         {
           "skill": "b2b client facing experience",
@@ -1899,22 +1961,34 @@
           "dev": 42.1
         },
         {
-          "skill": "kubernetes orchestration",
-          "median": 198500,
+          "skill": "contract negotiation",
+          "median": 207000,
+          "n": 3,
+          "dev": 38.0
+        },
+        {
+          "skill": "pipeline development",
+          "median": 201500,
           "n": 2,
-          "dev": 32.3
+          "dev": 34.3
         },
         {
-          "skill": "customer retention strategies",
-          "median": 196000,
-          "n": 3,
-          "dev": 30.7
+          "skill": "market intelligence",
+          "median": 201250,
+          "n": 2,
+          "dev": 34.2
         },
         {
-          "skill": "program management",
-          "median": 196000,
-          "n": 3,
-          "dev": 30.7
+          "skill": "procurement strategy",
+          "median": 197630,
+          "n": 2,
+          "dev": 31.8
+        },
+        {
+          "skill": "stakeholder partnership",
+          "median": 196500,
+          "n": 2,
+          "dev": 31.0
         },
         {
           "skill": "stakeholder influence",
@@ -1923,28 +1997,10 @@
           "dev": 30.0
         },
         {
-          "skill": "written communication",
+          "skill": "organizational skills",
           "median": 195000,
           "n": 2,
           "dev": 30.0
-        },
-        {
-          "skill": "medical device sales",
-          "median": 195000,
-          "n": 3,
-          "dev": 30.0
-        },
-        {
-          "skill": "program design",
-          "median": 194000,
-          "n": 3,
-          "dev": 29.3
-        },
-        {
-          "skill": "executive communication",
-          "median": 194000,
-          "n": 3,
-          "dev": 29.3
         },
         {
           "skill": "operating model design",
@@ -1953,13 +2009,19 @@
           "dev": 28.3
         },
         {
-          "skill": "media relations management",
-          "median": 192105,
+          "skill": "market trend analysis",
+          "median": 192350,
           "n": 2,
-          "dev": 28.1
+          "dev": 28.2
         },
         {
-          "skill": "financial communications",
+          "skill": "business development",
+          "median": 191000,
+          "n": 4,
+          "dev": 27.3
+        },
+        {
+          "skill": "thought leadership development",
           "median": 187105,
           "n": 2,
           "dev": 24.7
@@ -1975,30 +2037,6 @@
           "median": 184500,
           "n": 6,
           "dev": 23.0
-        },
-        {
-          "skill": "team leadership",
-          "median": 184500,
-          "n": 7,
-          "dev": 23.0
-        },
-        {
-          "skill": "technical communication",
-          "median": 182750,
-          "n": 2,
-          "dev": 21.8
-        },
-        {
-          "skill": "staff supervision coaching",
-          "median": 182250,
-          "n": 2,
-          "dev": 21.5
-        },
-        {
-          "skill": "nonprofit revenue recognition",
-          "median": 182250,
-          "n": 2,
-          "dev": 21.5
         }
       ]
     },
@@ -2007,28 +2045,28 @@
       "n_jobs": 60,
       "skills": [
         {
-          "skill": "strategic partnerships",
-          "median": 381750,
+          "skill": "revenue forecasting accuracy",
+          "median": 430000,
           "n": 2,
-          "dev": 180.3
+          "dev": 215.7
         },
         {
-          "skill": "team mentoring",
+          "skill": "open source software sales",
           "median": 372500,
           "n": 2,
           "dev": 173.5
         },
         {
-          "skill": "contract negotiation",
-          "median": 227000,
-          "n": 2,
-          "dev": 66.7
+          "skill": "revenue forecasting",
+          "median": 209500,
+          "n": 12,
+          "dev": 53.8
         },
         {
-          "skill": "territory planning",
-          "median": 192350,
-          "n": 4,
-          "dev": 41.2
+          "skill": "sales leadership",
+          "median": 197500,
+          "n": 7,
+          "dev": 45.0
         },
         {
           "skill": "go-to-market strategy",
@@ -2037,10 +2075,22 @@
           "dev": 39.4
         },
         {
-          "skill": "product knowledge",
-          "median": 179125,
+          "skill": "territory planning",
+          "median": 187200,
+          "n": 3,
+          "dev": 37.4
+        },
+        {
+          "skill": "consultative selling",
+          "median": 175000,
+          "n": 5,
+          "dev": 28.5
+        },
+        {
+          "skill": "api architecture",
+          "median": 170500,
           "n": 2,
-          "dev": 31.5
+          "dev": 25.2
         },
         {
           "skill": "product demonstrations",
@@ -2055,70 +2105,34 @@
           "dev": 25.2
         },
         {
-          "skill": "api architecture",
-          "median": 170500,
-          "n": 2,
-          "dev": 25.2
-        },
-        {
           "skill": "pipeline management",
           "median": 143750,
           "n": 9,
           "dev": 5.5
         },
         {
-          "skill": "account management",
-          "median": 141300,
-          "n": 4,
-          "dev": 3.7
-        },
-        {
-          "skill": "sales leadership",
-          "median": 136200,
-          "n": 4,
-          "dev": 0.0
-        },
-        {
-          "skill": "pipeline generation",
+          "skill": "team coaching and mentoring",
           "median": 136200,
           "n": 3,
           "dev": 0.0
         },
         {
-          "skill": "outbound strategy",
+          "skill": "ai utility implementation",
           "median": 136200,
           "n": 2,
           "dev": 0.0
         },
         {
-          "skill": "cross-functional collaboration",
-          "median": 136200,
-          "n": 3,
-          "dev": 0.0
-        },
-        {
-          "skill": "sales development leadership",
+          "skill": "sfdc administration",
           "median": 136200,
           "n": 2,
           "dev": 0.0
         },
         {
-          "skill": "customer relationship management",
-          "median": 129125,
+          "skill": "latam market knowledge",
+          "median": 136200,
           "n": 2,
-          "dev": -5.2
-        },
-        {
-          "skill": "b2b sales",
-          "median": 125225,
-          "n": 2,
-          "dev": -8.1
-        },
-        {
-          "skill": "pipeline forecasting",
-          "median": 124150,
-          "n": 2,
-          "dev": -8.8
+          "dev": 0.0
         },
         {
           "skill": "quota achievement",
@@ -2127,22 +2141,10 @@
           "dev": -8.8
         },
         {
-          "skill": "cold calling",
+          "skill": "negotiation",
           "median": 105875,
           "n": 2,
           "dev": -22.3
-        },
-        {
-          "skill": "relationship building",
-          "median": 100700,
-          "n": 6,
-          "dev": -26.1
-        },
-        {
-          "skill": "strategic planning",
-          "median": 99500,
-          "n": 3,
-          "dev": -26.9
         },
         {
           "skill": "territory management",
@@ -2151,16 +2153,16 @@
           "dev": -27.4
         },
         {
-          "skill": "sales",
-          "median": 96800,
-          "n": 3,
-          "dev": -28.9
-        },
-        {
-          "skill": "medicare advantage plans",
+          "skill": "in-home sales visits",
           "median": 90150,
           "n": 2,
           "dev": -33.8
+        },
+        {
+          "skill": "kpi tracking",
+          "median": 88375,
+          "n": 2,
+          "dev": -35.1
         },
         {
           "skill": "sales experience",
@@ -2175,16 +2177,46 @@
           "dev": -42.9
         },
         {
-          "skill": "inventory management",
-          "median": 76922,
-          "n": 2,
-          "dev": -43.5
+          "skill": "sales strategy",
+          "median": 68000,
+          "n": 9,
+          "dev": -50.1
         },
         {
           "skill": "team coaching",
           "median": 68000,
           "n": 6,
           "dev": -50.1
+        },
+        {
+          "skill": "sales management",
+          "median": 68000,
+          "n": 5,
+          "dev": -50.1
+        },
+        {
+          "skill": "performance analysis",
+          "median": 68000,
+          "n": 5,
+          "dev": -50.1
+        },
+        {
+          "skill": "coaching",
+          "median": 68000,
+          "n": 5,
+          "dev": -50.1
+        },
+        {
+          "skill": "workforce solutions development",
+          "median": 68000,
+          "n": 5,
+          "dev": -50.1
+        },
+        {
+          "skill": "customer service",
+          "median": 67422,
+          "n": 2,
+          "dev": -50.5
         }
       ]
     },
@@ -2193,22 +2225,10 @@
       "n_jobs": 37,
       "skills": [
         {
-          "skill": "team leadership",
-          "median": 310750,
-          "n": 2,
-          "dev": 122.0
-        },
-        {
-          "skill": "campaign orchestration",
-          "median": 233250,
-          "n": 2,
-          "dev": 66.6
-        },
-        {
-          "skill": "partner marketing",
-          "median": 230000,
-          "n": 2,
-          "dev": 64.3
+          "skill": "revenue forecasting",
+          "median": 256320,
+          "n": 3,
+          "dev": 83.1
         },
         {
           "skill": "go-to-market strategy",
@@ -2217,22 +2237,16 @@
           "dev": 61.2
         },
         {
-          "skill": "strategic planning",
-          "median": 195000,
-          "n": 5,
-          "dev": 39.3
-        },
-        {
-          "skill": "cross-functional leadership",
-          "median": 177500,
-          "n": 3,
-          "dev": 26.8
-        },
-        {
           "skill": "marketing analytics",
           "median": 167750,
           "n": 4,
           "dev": 19.8
+        },
+        {
+          "skill": "campaign orchestration",
+          "median": 165000,
+          "n": 3,
+          "dev": 17.9
         },
         {
           "skill": "agency management",
@@ -2241,21 +2255,21 @@
           "dev": 17.9
         },
         {
-          "skill": "abm",
-          "median": 142855,
+          "skill": "budget pacing",
+          "median": 153290,
           "n": 2,
-          "dev": 2.0
+          "dev": 9.5
+        },
+        {
+          "skill": "account based marketing",
+          "median": 142500,
+          "n": 2,
+          "dev": 1.8
         },
         {
           "skill": "project management",
           "median": 140000,
           "n": 7,
-          "dev": 0.0
-        },
-        {
-          "skill": "demand generation",
-          "median": 140000,
-          "n": 3,
           "dev": 0.0
         },
         {
@@ -2265,10 +2279,16 @@
           "dev": -1.4
         },
         {
-          "skill": "account-based marketing",
-          "median": 130000,
+          "skill": "demand generation strategy",
+          "median": 134750,
           "n": 2,
-          "dev": -7.1
+          "dev": -3.7
+        },
+        {
+          "skill": "demand generation",
+          "median": 133250,
+          "n": 4,
+          "dev": -4.8
         },
         {
           "skill": "data analysis",
@@ -2277,16 +2297,40 @@
           "dev": -9.6
         },
         {
-          "skill": "campaign management",
-          "median": 126500,
-          "n": 3,
-          "dev": -9.6
+          "skill": "marketing automation",
+          "median": 119610,
+          "n": 5,
+          "dev": -14.6
+        },
+        {
+          "skill": "vendor coordination",
+          "median": 117250,
+          "n": 2,
+          "dev": -16.2
         },
         {
           "skill": "growth marketing",
           "median": 112685,
           "n": 2,
           "dev": -19.5
+        },
+        {
+          "skill": "zuddl",
+          "median": 112500,
+          "n": 2,
+          "dev": -19.6
+        },
+        {
+          "skill": "monday.com",
+          "median": 112500,
+          "n": 2,
+          "dev": -19.6
+        },
+        {
+          "skill": "splash",
+          "median": 112500,
+          "n": 2,
+          "dev": -19.6
         }
       ]
     },
@@ -2295,10 +2339,10 @@
       "n_jobs": 9,
       "skills": [
         {
-          "skill": "policy development",
-          "median": 175000,
+          "skill": "risk assessment",
+          "median": 155000,
           "n": 2,
-          "dev": 12.9
+          "dev": 0.0
         }
       ]
     },
